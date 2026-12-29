@@ -1,11 +1,10 @@
-
 <div align="center">
 
 # Hi there, I'm Jackline! 👋
 
 ### 🚀 Software Engineer born to solve problems using technology
 
-I am a passionate developer focused on building clean, functional, and impactful web applications.<br>
+I am a passionate developer focused on building clean, functional, and impactful web and mobile applications.<br>
 I love turning complex problems into simple, beautiful digital solutions.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/namaganda-jackline-68a1b6318)
@@ -50,6 +49,7 @@ I love turning complex problems into simple, beautiful digital solutions.
 
 | Project | Description |
 | --- | --- |
+| 🌞 [My Day](https://github.com/namagandajackline001-source/my_first_app) | A Flutter routine tracker with a calendar, daily reflections and weekly insights |
 | 🌿 [Wandegeya Wellness Hub](https://github.com/namagandajackline001-source/Wandegeya-Wellness-Hub) | A privacy-first wellness platform to combat drug abuse |
 | ⭐ [Namaganda-Jackline](https://github.com/namagandajackline001-source/Namaganda-Jackline) | My primary software engineering showcase |
 | ☕ [WEBSITE](https://github.com/namagandajackline001-source/WEBSITE) | A web application built using Java |
@@ -62,6 +62,3 @@ I love turning complex problems into simple, beautiful digital solutions.
 ✨ *Thanks for stopping by. Let's build something great together!* ✨
 
 </div>
-
-
-
